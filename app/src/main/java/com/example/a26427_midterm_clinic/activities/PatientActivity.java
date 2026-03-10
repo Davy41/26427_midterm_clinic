@@ -54,6 +54,11 @@ public class PatientActivity extends AppCompatActivity {
             return;
         }
 
+        if (phone.length() != 10 || !phone.matches("\\d{10}")) {
+            Toast.makeText(this, "Phone number must be exactly 10 digits", Toast.LENGTH_SHORT).show();
+            return;
+        }
+
         try {
             Patient patient = new Patient(0, name, phone, gender, birthDate);
             long result = db.insertPatient(patient);
