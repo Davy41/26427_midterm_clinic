@@ -6,7 +6,8 @@
     android:padding="16dp">
 
     <TextView
-        android:layout_width="wrap_content"
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Add Consultation"
         android:textSize="20sp"
@@ -22,35 +23,49 @@
         android:id="@+id/etDiagnosis"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Diagnosis"
-        android:layout_marginTop="8dp" />
+        android:layout_marginTop="8dp"
+        android:hint="Diagnosis" />
 
     <EditText
         android:id="@+id/etPrescription"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Prescription"
-        android:layout_marginTop="8dp" />
+        android:layout_marginTop="8dp"
+        android:hint="Prescription" />
 
-    <EditText
-        android:id="@+id/etFee"
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Consultation Fee"
-        android:inputType="numberDecimal"
-        android:layout_marginTop="8dp" />
+        android:layout_height="55dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etFee"
+            android:layout_width="193dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Consultation Fee"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RWF"
+            android:textSize="20sp"
+            android:layout_marginTop="10dp"
+            android:textStyle="bold" />
+    </LinearLayout>
 
     <CheckBox
         android:id="@+id/cbFollowUp"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Follow-up Required"
-        android:layout_marginTop="8dp" />
+        android:layout_marginTop="8dp"
+        android:text="Follow-up Required" />
 
     <Button
         android:id="@+id/btnSaveConsultation"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Save Consultation"
-        android:layout_marginTop="16dp" />
+        android:layout_marginTop="16dp"
+        android:text="Save Consultation" />
 </LinearLayout>
